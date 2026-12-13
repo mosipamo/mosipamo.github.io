@@ -581,81 +581,152 @@
 }
 
 /* ---------- Projects ---------- */
-.project-grid {
-	list-style: none;
-	margin: 1.8rem 0 0;
-	padding: 0;
-	display: grid;
-	grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
-	gap: 1.1rem;
-}
-
-.project-card {
-	background: var(--paper-raised);
-	border: 1px solid var(--rule);
-	border-radius: 6px;
-	padding: 1.2rem;
+.project-list {
+	margin-top: 1.8rem;
 	display: flex;
 	flex-direction: column;
-	transition:
-		transform 0.25s ease,
-		border-color 0.25s ease,
-		box-shadow 0.25s ease;
 }
 
-.project-card:hover {
-	transform: translateY(-3px);
-	border-color: var(--amber);
-	box-shadow: 0 10px 24px -12px var(--shadow);
+.project-entry {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: 0.8rem;
+	padding: 1.8rem 0;
+	border-top: 1px solid var(--rule);
 }
 
-.project-card__period {
+.project-entry:first-child {
+	padding-top: 0;
+	border-top: 0;
+}
+
+.project-entry__meta {
+	display: flex;
+	align-items: baseline;
+	flex-wrap: wrap;
+	gap: 0.5rem 0.8rem;
+}
+
+.project-entry__index {
+	font-size: 0.8rem;
 	color: var(--amber);
-	font-size: 0.78rem;
-	margin: 0 0 0.4rem;
 }
 
-.project-card__title {
-	font-size: 1.15rem;
-	margin: 0 0 0.5rem;
-}
-
-.project-card__summary {
-	margin: 0 0 0.9rem;
+.project-entry__period {
+	margin: 0;
 	color: var(--ink-soft);
-	font-size: 0.95rem;
-	flex-grow: 1;
+	font-size: 0.78rem;
 }
 
-.project-card__tags {
+.project-entry__tags {
 	list-style: none;
 	display: flex;
 	flex-wrap: wrap;
-	gap: 0.4rem;
-	margin: 0 0 0.9rem;
+	gap: 0.35rem;
+	margin: 0;
 	padding: 0;
 }
 
-.project-card__tags li {
-	font-size: 0.72rem;
+.project-entry__tags li {
+	font-size: 0.7rem;
 	color: var(--ink-soft);
 	border: 1px solid var(--rule);
 	border-radius: 999px;
-	padding: 0.2rem 0.55rem;
-	transition:
-		border-color 0.2s ease,
-		color 0.2s ease;
+	padding: 0.15rem 0.5rem;
 }
 
-.project-card__tags li:hover {
-	border-color: var(--amber);
+.project-entry__title {
+	font-size: 1.35rem;
+	margin: 0 0 0.6rem;
+}
+
+.project-entry__summary {
+	margin: 0 0 0.9rem;
+	color: var(--ink-soft);
+	max-width: 62ch;
+}
+
+.project-entry__highlights {
+	list-style: none;
+	margin: 0 0 1rem;
+	padding: 0;
+	display: flex;
+	flex-direction: column;
+	gap: 0.4rem;
+}
+
+.project-entry__highlights li {
+	position: relative;
+	padding-left: 1.1rem;
+	color: var(--ink-soft);
+	font-size: 0.93rem;
+}
+
+.project-entry__highlights li::before {
+	content: "—";
+	position: absolute;
+	left: 0;
 	color: var(--amber);
 }
 
-.project-card__links {
+.project-entry__metrics {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+	gap: 0.8rem;
+	margin: 0 0 1.1rem;
+	padding: 0.9rem 0;
+	border-top: 1px solid var(--rule);
+	border-bottom: 1px solid var(--rule);
+}
+
+.project-entry__metric dt {
+	font-size: 0.68rem;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: var(--ink-soft);
+}
+
+.project-entry__metric dd {
+	margin: 0.15rem 0 0;
+	font-family: var(--font-display);
+	font-size: 1.2rem;
+	color: var(--amber);
+}
+
+.project-entry__links {
 	display: flex;
-	gap: 1rem;
-	font-size: 0.9rem;
+	gap: 1.1rem;
+}
+
+.project-entry__links a {
+	color: var(--amber);
+	text-decoration: none;
+	font-family: var(--font-mono);
+	font-size: 0.82rem;
+	border-bottom: 1px solid transparent;
+	transition: border-color 0.2s ease;
+}
+
+.project-entry__links a:hover {
+	border-color: var(--amber);
+}
+
+@media (min-width: 760px) {
+	.project-entry {
+		grid-template-columns: 180px minmax(0, 1fr);
+		gap: 2rem;
+		padding: 2rem 0;
+	}
+
+	.project-entry__meta {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+
+	.project-entry__tags {
+		flex-direction: column;
+		align-items: flex-start;
+	}
 }
 
 /* ---------- Skills ---------- */

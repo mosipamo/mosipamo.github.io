@@ -1,56 +1,102 @@
 [
 	{
-		"id": "project-1",
+		"id": "image-restoration",
+		"title": "Image Restoration",
+		"period": "2026",
+		"tags": ["Computer Vision", "U-Net", "PyTorch"],
+		"summary": "A supervised deep learning pipeline that restores damaged old photographs — removing scratches, noise, and fading — using a U-Net trained on paired damaged/clean images.",
+		"highlights": [
+			"Trained a ~7.8M-parameter U-Net with L1 loss for 50 epochs on a Colab T4 GPU.",
+			"Cleared both course thresholds by a wide margin: 23.27 dB mean PSNR (≥ 20) and 0.864 mean SSIM (≥ 0.65).",
+			"Compared autoencoder, VAE, GAN, and U-Net approaches in the project report."
+		],
+		"metrics": [
+			{ "label": "PSNR", "value": "23.27 dB" },
+			{ "label": "SSIM", "value": "0.864" },
+			{ "label": "Parameters", "value": "7.77M" }
+		],
+		"repoUrl": "https://github.com/mosipamo/Image-Restoration.git",
+		"reportUrl": "https://github.com/mosipamo/Image-Restoration/blob/main/CV_Final_Project_Report.pdf",
+		"liveUrl": ""
+	},
+	{
+		"id": "sentiment-analysis",
+		"title": "Sentiment Analysis",
+		"period": "2026",
+		"tags": ["Natural Language Processing", "scikit-learn", "Streamlit"],
+		"summary": "An end-to-end machine learning pipeline that classifies short texts and tweets as positive or negative, served through an interactive Streamlit app.",
+		"highlights": [
+			"Built the full workflow: EDA, text preprocessing, TF-IDF features (5,000 unigrams + bigrams), model comparison, and deployment.",
+			"Logistic Regression performed best at 77.15% accuracy and 0.7715 macro-F1 on the Sentiment140 dataset."
+		],
+		"metrics": [
+			{ "label": "Accuracy", "value": "77.15%" },
+			{ "label": "Macro F1", "value": "0.7715" },
+			{ "label": "Dataset", "value": "1.6M tweets" }
+		],
+		"repoUrl": "https://github.com/mosipamo/Sentiment-Analysis.git",
+		"reportUrl": "",
+		"liveUrl": ""
+	},
+	{
+		"id": "internet-engineering",
+		"title": "Internet Engineering Course",
+		"period": "2026",
+		"tags": ["Java", "Spring Boot", "React", "PostgreSQL", "Docker"],
+		"summary": "The same blog platform rebuilt across six modules, from a hand-rolled Java HTTP server to a fully containerized, authenticated full-stack application.",
+		"highlights": [
+			"Started with a plain Java HTTP server — custom router, controllers, template engine, and static file serving — then migrated it to Spring Boot.",
+			"Added a React frontend, PostgreSQL persistence with JPA, and JWT authentication with Spring Security.",
+			"Packaged the frontend, backend, and database as a single Docker Compose stack."
+		],
+		"metrics": [],
+		"repoUrl": "https://github.com/mosipamo/Internet-Engineering-Course.git",
+		"reportUrl": "",
+		"liveUrl": ""
+	},
+	{
+		"id": "deep-generative-models",
 		"title": "Deep Generative Models Course",
 		"period": "2025",
 		"tags": ["Python", "Generative AI"],
-		"summary": "This course explores deep generative models using state-of-the-art techniques.",
+		"summary": "Four assignments spanning the major generative model families, each pairing annotated notebooks with a written report.",
+		"highlights": [
+			"Implemented autoregressive models and VAEs, GAN variants (DCGAN, WGAN), normalizing flows, energy-based models, and DDPM diffusion.",
+			"Explored training instabilities, density-estimation trade-offs, and image synthesis evaluated with FID and IS."
+		],
+		"metrics": [],
 		"repoUrl": "https://github.com/mosipamo/Deep-Generative-Models-Course.git",
+		"reportUrl": "",
 		"liveUrl": ""
 	},
 	{
-		"id": "project-2",
+		"id": "machine-learning",
 		"title": "Machine Learning Course",
 		"period": "2025",
 		"tags": ["Machine Learning"],
-		"summary": "A comprehensive course covering machine learning concepts and techniques.",
+		"summary": "Assignments covering the field end-to-end, from Bayesian classifiers to deep learning with transfer learning.",
+		"highlights": [
+			"Worked through probability and Bayesian classifiers, optimization and genetic algorithms, SVMs, decision trees, clustering, and dimensionality reduction.",
+			"Built a Naive Bayes spam filter on the TREC 2005 corpus (~90% accuracy) and an audio language-identification final project."
+		],
+		"metrics": [],
 		"repoUrl": "https://github.com/mosipamo/Machine-Learning-Course.git",
+		"reportUrl": "",
 		"liveUrl": ""
 	},
 	{
-		"id": "project-3",
+		"id": "artificial-intelligence",
 		"title": "Artificial Intelligence Course",
 		"period": "2024",
 		"tags": ["AI"],
-		"summary": "A course covering artificial intelligence concepts and techniques.",
+		"summary": "Six assignments covering the core AI toolkit, from search and probabilistic models to reinforcement learning.",
+		"highlights": [
+			"Implemented a genetic algorithm for 0/1 knapsack, HMM-based spoken-digit and speaker recognition on ~3,000 recordings, and CNN feature clustering of flower images.",
+			"Built a Word2Vec + CNN tweet-intent classifier and a two-agent Q-learning Snake game with pygame."
+		],
+		"metrics": [],
 		"repoUrl": "https://github.com/mosipamo/Artificial-Intelligence-Course.git",
-		"liveUrl": ""
-	},
-	{
-		"id": "project-4",
-		"title": "Internet Engineering Course",
-		"period": "2026",
-		"tags": ["Software Engineering"],
-		"summary": "A hands-on Internet Engineering course: the same blog/article app rebuilt step-by-step — from a raw Java HTTP server to a full Spring Boot + React + PostgreSQL stack with JWT auth, fully dockerized.",
-		"repoUrl": "https://github.com/mosipamo/Internet-Engineering-Course.git",
-		"liveUrl": ""
-	},
-	{
-		"id": "project-5",
-		"title": "Image Restoration",
-		"period": "2026",
-		"tags": ["Computer Vision"],
-		"summary": "A supervised deep learning pipeline that restores damaged old photographs — removing scratches, noise, and fading — using a U-Net trained on paired damaged/clean images.",
-		"repoUrl": "https://github.com/mosipamo/Image-Restoration.git",
-		"liveUrl": ""
-	},
-	{
-		"id": "project-6",
-		"title": "Sentiment Analysis Project",
-		"period": "2026",
-		"tags": ["Natural Language Processing", "AI"],
-		"summary": "A machine learning pipeline that classifies short texts and tweets as positive or negative sentiment, with an interactive Streamlit web app for live predictions.",
-		"repoUrl": "https://github.com/mosipamo/Sentiment-Analysis.git",
+		"reportUrl": "",
 		"liveUrl": ""
 	}
 ]
